@@ -1,5 +1,12 @@
 # ChronosEngine
 
+ChronosEngine is an experimental Java 21 Hybrid Logical Clock (HLC) and event-sequencing prototype. It explores local timestamp state transitions, logical counters, timestamp comparison, and a network-simulation harness.
+
+## Scope and limitations
+
+The implementation is a library/simulation experiment, not a distributed time service. Correctness across real nodes depends on message validation, node identity, clock assumptions, overflow handling, and deployment behavior that must be tested separately. HLC ordering does not synchronize physical clocks or prove application-level causality by itself.
+
+
 ChronosEngine is a zero-dependency Hybrid Logical Clock (HLC) and event-sequencing engine written in Java 21, specifically designed for systems engineers and distributed systems architects who need strict causal consistency without incurring the heavy coordination overhead of centralized atomic clocks or synchronized hardware.
 
 ## Architecture
